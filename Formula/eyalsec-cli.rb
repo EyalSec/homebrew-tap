@@ -5,23 +5,23 @@ class EyalsecCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.1.0/eyalsec-cli_0.1.0_darwin_arm64.tar.gz"
-      sha256 "783bf7b59369b364f4e479e467edbac7db359e58046a94a99d1a17fcb3d46766"
+      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.2.0/eyalsec-cli_0.2.0_darwin_arm64.tar.gz"
+      sha256 "61e41253562d59c4f05e8f1d71c2bbd87bd880afc3cc529ab2896af8f7279d22"
     end
     on_intel do
-      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.1.0/eyalsec-cli_0.1.0_darwin_amd64.tar.gz"
-      sha256 "c1ebc592f1d47cb28490c7328c538a0d0eac71c10b8c91407299606349225fc3"
+      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.2.0/eyalsec-cli_0.2.0_darwin_amd64.tar.gz"
+      sha256 "48e48c843ca2d0e5a908dd6a756036553cd864ac95034f4d142c0328db3c4262"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.1.0/eyalsec-cli_0.1.0_linux_arm64.tar.gz"
-      sha256 "871de92f396c984001ad173dab8417282394ce1713aec6d31f2d8fa6164e0ae6"
+      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.2.0/eyalsec-cli_0.2.0_linux_arm64.tar.gz"
+      sha256 "faf979413061a2d3a52fd11680b404ed846549fcc31f1bee99930424bab3b6bf"
     end
     on_intel do
-      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.1.0/eyalsec-cli_0.1.0_linux_amd64.tar.gz"
-      sha256 "09b4bd684b79e9a07b282784379c5697df435b3fc4db1bcede1fc513bce6e3c6"
+      url "https://github.com/EyalSec/eyalsec-cli/releases/download/v0.2.0/eyalsec-cli_0.2.0_linux_amd64.tar.gz"
+      sha256 "a5039050d2b8340d82c265e341100b9c66ef76fb812e8f59aaa34e30d8e762d8"
     end
   end
 
