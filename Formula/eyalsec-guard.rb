@@ -7,6 +7,8 @@ class EyalsecGuard < Formula
   sha256 "579da534fad7b9df87f6ab525fd3075a79af30f1626b7f0dbf00ac168690f05b"
   license "MIT"
 
+  deprecate! date: "2026-12-23", because: "is replaced by es-python: brew install eyalsec/tap/es-python"
+
   depends_on "python@3.13"
 
   def install

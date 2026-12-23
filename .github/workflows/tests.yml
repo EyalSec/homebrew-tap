@@ -33,6 +33,14 @@ jobs:
           tap="${{ steps.setup.outputs.tap-name }}"
           for f in "${formulae[@]}"; do
             name="$tap/$(basename "$f" .rb)"
+            if grep -q 'depends_on :linux' "$f" && [ "$(uname -s)" != Linux ]; then
+              echo "$name is for Linux."
+              continue
+            fi
+            if grep -q 'deprecate!' "$f"; then
+              echo "$name is deprecated."
+              continue
+            fi
             brew audit --strict --online --formula "$name"
             brew install --formula "$name"
             brew test "$name"
