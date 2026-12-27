@@ -22,6 +22,10 @@ es-python is runtime application self-protection (RASP) and interactive applicat
 
 Questions: support@eyalsec.com. Security reports: security@eyalsec.com.
 
+## Find EyalSec
+
+[Website](https://eyalsec.com) · [Python security guides](https://eyalsec.com/docs/python-security-guides) · [Live attack demo](https://vp.eyalsec.com) · [YouTube](https://www.youtube.com/@EyalSec) · [LinkedIn](https://www.linkedin.com/company/eyalsec/) · [X](https://x.com/eyalsec) · [Bluesky](https://bsky.app/profile/eyalsec.com) · [DEV](https://dev.to/eyalsec) · [Medium](https://medium.com/@eyalsec_team) · [HackerOne](https://hackerone.com/eyalsec) · [PyPI](https://pypi.org/project/es-python/)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
